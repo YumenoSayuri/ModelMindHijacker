@@ -1,0 +1,25 @@
+{
+  "name": "model-mind-hijacker",
+  "version": "1.0.0",
+  "description": "A multi-protocol AI proxy for full-chain model, protocol, and system prompt takeover.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-local.js"
+  },
+  "keywords": [
+    "ai-proxy",
+    "model-router",
+    "prompt-hijack",
+    "protocol-converter",
+    "openai-compatible",
+    "anthropic-compatible",
+    "gemini-compatible"
+  ],
+  "author": "辉宝",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
