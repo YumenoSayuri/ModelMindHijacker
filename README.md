@@ -421,10 +421,6 @@ npm test
 - 显式上游路由解析优先级
 - `UPSTREAM_API_TYPE` 归一化
 - Chat / Anthropic / Gemini 下游跨协议请求转换
-## 开源协议
-
-本项目使用 MIT License 开源，详见 `LICENSE`。
-
 - Responses → Chat / Anthropic / Gemini 的请求转换
 - Chat / Anthropic / Gemini / Responses 非流式结果协议包装
 - Chat / Anthropic / Gemini 流式 delta 提取
@@ -436,3 +432,7 @@ npm test
 - `MODEL_MAP` 目前使用简单字符串格式解析，不支持转义逗号或冒号
 - 请求日志当前使用简单 txt 追加写入，不做日志切分
 - 返回结果会按原下游协议做最小兼容包装；同协议上下游场景等价于直通
+
+## 开源协议
+
+本项目使用 MIT License 开源，详见 `LICENSE`。
